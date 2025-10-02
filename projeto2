@@ -1,0 +1,133 @@
+# boas vindas  
+
+print ( 'olá jhenyffer ribeiro, seja bem vinda !') 
+
+ 
+
+# marmitas  
+
+tabela = [] 
+
+print ('==== CARDAPIO MAMIRTAS ====') 
+
+print ('1. sabor : BIFE ACEBOLADO - BA') 
+
+print ( 'tamanho: P -  16.00 ') 
+
+print ( 'tamanho: M -  18.00 ') 
+
+print ( 'tamanho: G -  22.00 ') 
+
+print ('2. sabor : FILE DE FRANGO - FF ') 
+
+print ( 'tamanho: P -  15.00' ) 
+
+print ( 'tamanho: M -  17.00') 
+
+print ( 'tamanho: G -  21.00') 
+
+ 
+
+total_pedido = 0 
+
+ 
+
+while True: 
+
+    sabor= input ('qual sabor deseja escolher? sabor 1 ou 2:') 
+
+ 
+
+    if sabor == '1': 
+
+        print ( 'voce escolheu BIFE ACEBOLADO - BA' ) 
+
+        tamanho = input ('qual tamanho deseja?) ( P,M ou G):') 
+
+ 
+
+        if tamanho == 'P': 
+
+           print ( ' voce escolheu tamanho P, o valor a pagar é de 16.00') 
+
+           total_pedido += 16.00 
+
+        elif tamanho == 'M': 
+
+           print ( ' voce escolheu tamanho P, o valor a pagar é de 18.00') 
+
+           total_pedido += 18.00 
+
+        elif tamanho == 'G': 
+
+           print ( ' voce escolheu tamanho P, o valor a pagar é de 22.00') 
+
+           total_pedido += 22.00 
+
+        else: 
+
+           print( ' tamanho invalido . Tente novamente') 
+
+           continue #volta ao inicio do loop 
+
+ 
+
+    elif sabor == '2': 
+
+        print ( ' voce escolheu FILE DE FRANGO - FF ') 
+
+        print ( ' tamanhos disponíveis P - R$ 15.00 , M - R$ 17.00 , G- R$ 21.00:' ) 
+
+        tamanho = input ('qual tamanho deseja? (P,M ou G):') 
+
+ 
+
+        if tamanho == 'P' : 
+
+           print ( ' voce escolheu tamanho P, o valor a pagar é de 15.00') 
+
+           total_pedido += 15.00 
+
+        elif tamanho == 'M': 
+
+           print ( ' voce escolheu tamanho M, o valor a pagar é de 17.00') 
+
+           total_pedido += 17.00 
+
+        elif tamanho == 'G': 
+
+           print ( ' voce escolheu tamanho G, o valor a pagar é de 21.00') 
+
+           total_pedido += 21.00 
+
+        else: 
+
+           print( 'tamanho invalido . Tente novamente') 
+
+           continue # volta ao inicio do loop 
+
+ 
+
+    else: 
+
+      print( ' Opção invalida . Tente novamente') 
+
+      continue #volta ao inicio do loop 
+
+     
+
+    # caso deseje pedir mais algo 
+
+    continuar = input (' deseja pedir mais alguma coisa? ( SIM ou NAO):') 
+
+    if continuar == 'NAO': 
+
+       break # encerra o loop  
+
+     
+
+# valor total acumulado  
+
+print ( f'\nValor total do pedido: R$ {total_pedido:.2f}') 
+
+ 
